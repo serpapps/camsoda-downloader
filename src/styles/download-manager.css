@@ -1,0 +1,11 @@
+﻿/* Basic stylesheet for CAMSODA Download Manager */
+#CAMSODA-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#CAMSODA-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
+
